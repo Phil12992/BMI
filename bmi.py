@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.set_page_config(page_title="BMI Rechner", layout="centered")
-st.title("🧮 BMI Rechner")
+st.title("🧮 BMI Rechner 2")
 
 # Eingabefelder
 alter = st.slider("Alter", 10, 100, 25)
@@ -32,4 +32,5 @@ def bewerte_bmi(bmi, alter):
 
 kategorie = bewerte_bmi(bmi, alter)
 st.write(f"**Kategorie:** {kategorie}")
+
 
